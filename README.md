@@ -1,16 +1,19 @@
-### Hi there 👋
+# Hi there, I'm Nyaaar 👋
 
-<!--
-**nyaaarlathotep/nyaaarlathotep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
--->
+Backend Software Engineer
 
-- 🔭 I'm a student again. bravo~
-- 💘 I’m currently busy preparing for my summer internship interview.
-- 💬 Ask me about ero game(no).
-- 📝 I regularly write articles on https://nyaaarlathotep.github.io/.
+### 👨‍💻 About Me
 
+- 💼 Currently working as a Backend Development Engineer at Tencent.
+- 🛠️ Focus on complex financial domain logic, financial statements, monthly closing, and Java.
+- 🧪 Exploring Functional Programming & Scheme.
+- 📝 I regularly write technical & personal articles on [nyaaarlathotep.github.io](https://nyaaarlathotep.github.io/).
+- 🎮 Strategy & Simulation fan (Factorio, RimWorld, Dwarf Fortress).
+- ⚡ Outside of coding: Running (5k/10k) 🏃‍♂️, Call of Cthulhu Keeper 🐙, or cooking steak 🥩.
+- 💬 Ask me about Java/Rust, dynamic workflows, strategy games, or ero game(no).
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=nyaaarlathotep&count_private=true)
+### 🛠️ Tech Stack
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nyaaarlathotep&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+- **Languages:** Java, Go, Rust, Python
+- **Frameworks & Middleware:** Spring Boot, Dubbo, Kafka, Redis
+- **Infrastructure:** Docker, Linux, Unraid
