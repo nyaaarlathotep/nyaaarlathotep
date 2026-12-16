@@ -14,6 +14,6 @@ Backend Software Engineer
 
 ### 🛠️ Tech Stack
 
-- **Languages:** Java, Go, Rust, Python
+- **Languages:** Java, Go, Rust
 - **Frameworks & Middleware:** Spring Boot, Dubbo, Kafka, Redis
 - **Infrastructure:** Docker, Linux, Unraid
